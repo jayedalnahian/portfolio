@@ -20,7 +20,7 @@ function generateRefreshToken(payload: AuthPayload): string {
 export async function login(input: LoginInput) {
   const user = await prisma.user.findUnique({ where: { email: input.email } });
   if (!user) {
-    return { error: "Invalid credentials" as const };
+    return { error: "Invalid credentials or user not found" as const };
   }
 
   const valid = await bcrypt.compare(input.password, user.hashedPassword);
