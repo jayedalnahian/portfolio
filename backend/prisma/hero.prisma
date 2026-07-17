@@ -1,0 +1,8 @@
+model HeroSection {
+  id           String  @id @default(cuid())
+  name         String
+  designation  String
+  shortIntro   String
+  photoUrl     String?
+  resumeUrl    String?
+}

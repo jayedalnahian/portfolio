@@ -1,0 +1,8 @@
+model Education {
+  id          String  @id @default(cuid())
+  institution String
+  degree      String
+  duration    String
+  result      String?
+  order       Int     @default(0)
+}

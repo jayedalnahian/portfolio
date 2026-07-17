@@ -1,0 +1,6 @@
+model SectionConfig {
+  id         String     @id @default(cuid())
+  sectionKey SectionKey @unique
+  isVisible  Boolean    @default(true)
+  order      Int        @default(0)
+}

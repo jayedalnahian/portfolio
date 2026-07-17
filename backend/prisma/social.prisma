@@ -1,0 +1,7 @@
+model SocialLink {
+  id       String @id @default(cuid())
+  platform String
+  url      String
+  icon     String
+  order    Int    @default(0)
+}

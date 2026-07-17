@@ -1,0 +1,14 @@
+model ContactSection {
+  id             String  @id @default(cuid())
+  email          String
+  phoneNumber    String
+  whatsappNumber String?
+}
+
+model ContactSubmission {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  message   String
+  createdAt DateTime @default(now())
+}

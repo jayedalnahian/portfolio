@@ -1,0 +1,9 @@
+model Testimonial {
+  id          String  @id @default(cuid())
+  name        String
+  designation String?
+  photoUrl    String?
+  message     String
+  rating      Int     @default(5)
+  order       Int     @default(0)
+}

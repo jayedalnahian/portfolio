@@ -1,0 +1,4 @@
+model AboutSection {
+  id      String @id @default(cuid())
+  content String
+}

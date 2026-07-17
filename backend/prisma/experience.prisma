@@ -1,0 +1,11 @@
+model Experience {
+  id          String   @id @default(cuid())
+  institution String
+  role        String
+  startDate   DateTime
+  endDate     DateTime?
+  description String
+  order       Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}

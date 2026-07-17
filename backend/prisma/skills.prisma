@@ -1,0 +1,8 @@
+model Skill {
+  id       String @id @default(cuid())
+  name     String
+  icon     String?
+  category String
+  level    Int    @default(50)
+  order    Int    @default(0)
+}

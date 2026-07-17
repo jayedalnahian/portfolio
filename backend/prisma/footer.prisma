@@ -1,0 +1,5 @@
+model FooterSection {
+  id            String  @id @default(cuid())
+  copyrightText String
+  showFooter    Boolean @default(true)
+}

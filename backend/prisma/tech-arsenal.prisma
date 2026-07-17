@@ -1,0 +1,7 @@
+model TechArsenalItem {
+  id       String @id @default(cuid())
+  name     String
+  icon     String?
+  category String
+  order    Int    @default(0)
+}
